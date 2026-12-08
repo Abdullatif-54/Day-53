@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate the Factorial</title>
+</head>
+<body>
+    <!-- write a program to calculate factorial of a number using reduce and using for loops -->
+</body>
+<script>
+     //////////loops
+let num = 6;
+let result = 1;
+for (let i = num; i >= 1; i--) {
+    result = result * i;
+}
+console.log(result); // 120
+ /////////////reduce
+
+ let numb = 6;
+let numbers = Array.from(
+    {length: numb},
+    (_, i ) => i +1
+);
+
+let factorial = numbers.reduce(
+    (acc , current ) => acc * current, 1
+);
+console.log(factorial)
+
+</script>
+</html>
